@@ -89,7 +89,9 @@ public List<MobileEntity> brandDetails(String a);
     List<MobileEntity> getAr();
 
 	
-	
+	//GIT project test - get all details
+		@Query(value="select e from MobileEntity e")
+		public List<MobileEntity> getValueG();
 	
 	
 	

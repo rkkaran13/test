@@ -229,6 +229,9 @@ public List<MobileEntity> getAr(Integer a)throws ArithmeticException {
 }
 }
 
+public List<MobileEntity> getValueG(){
+	return md.getValueG();
+}
 
 
 

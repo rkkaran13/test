@@ -153,7 +153,9 @@ public List<MobileEntity> getAr()
 	return mr.getAr();
 }
 
-
+public List<MobileEntity> getValueG(){
+	return mr.getValueG();
+}
 
 
 

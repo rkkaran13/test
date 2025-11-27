@@ -229,7 +229,10 @@ public class MobileController {
 	}
 	
 	
-	
+	@GetMapping (value="getGittest")
+	public  List<MobileEntity> getValueG(){
+		return ms.getValueG();
+	}
 	
 	
 	
